@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: #f7f5ef;
+  color: #17212b;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+th,
+td {
+  white-space: nowrap;
+}
